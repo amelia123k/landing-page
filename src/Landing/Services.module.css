@@ -1,0 +1,70 @@
+.services{
+    padding: 4rem 2rem;
+    background-color: #f5f5f5;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: start;
+
+}
+.col{
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+.headingblock{
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: start;
+}
+.h2{
+    font-size: 1.5rem;
+    font-weight: 900;
+    line-height: 1.5rem;
+    letter-spacing: -0.02em;
+    width: 100%;
+    color: black;
+
+}
+.redline{
+   width: 90px;
+  height: 4px;
+  background: #007bff;
+  margin: 0.1rem 0 1.5rem;
+  border-radius: 999px;
+}
+.btn{
+    background: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.8rem;
+    border-radius: 999px 0% 999px 0%;
+    font-weight: 800;
+    cursor: pointer;
+    font-size: 0.78rem;
+}
+.card{
+    background : #ffffff;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    border-radius: 0 60px 0 60px;
+}
+.featured{
+    background: #007bff;
+    color:blanchedalmond
+}
+.cardtitle{
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+.subtext{
+    font-size: 0.78rem;
+    line-height: 1.75;
+    width: 100%;
+}
